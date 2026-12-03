@@ -1,15 +1,13 @@
- G&B
-
-<img width="2048" height="2048" alt="Untitled12_20261130184213" src="https://github.com/user-attachments/assets/e0efbfe1-034d-419e-a1d8-0cee4ea4884b" />
-
-
-   
-─────୨ৎ────────୨ৎ────────୨ৎ──
-   ˚ ༘♡ ·˚꒰ have fun ^_-꒱
-    follow me
-
-<img width="2048" height="2048" alt="Untitled12_20261201164402" src="https://github.com/user-attachments/assets/51db58ad-4c7a-4aa6-919a-65a725d63b67" />
-      I LOVE BARRY KARL☆⋆｡𖦹°‧★
-    ˚ ༘♡ ·˚꒰ sing atabook pls❤꒱ ₊˚ˑ༄
+ 
+I LOVE BARRY and KARL☆⋆｡𖦹°‧★
     
-<img width="2048" height="352" alt="IMG_20261201_165428" src="https://github.com/user-attachments/assets/93955e88-52a0-4953-a340-22b807d1b274" />
+<img width="2048" height="2048" alt="Untitled16_20261203170348" src="https://github.com/user-attachments/assets/ca2e1504-6d51-45f8-b48b-197a5b94cea5" />
+
+:♡.•♬✧⁽⁽ଘ( ˊᵕˋ )ଓ⁾⁾*+:•*∴
+
+
+<img width="2048" height="2048" alt="Untitled16_20261203170443" src="https://github.com/user-attachments/assets/49a7f8a6-70ec-49db-a78e-72762437a8a6" />
+
+⋆. 𐙚 ˚pls sing my Strawpage ⋆🐾
+
+<img width="2048" height="352" alt="IMG_20261201_165428" src="https://github.com/user-attachments/assets/09726f2b-6168-4049-a8c6-9c6292ba6e94" />
