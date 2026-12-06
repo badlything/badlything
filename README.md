@@ -22,17 +22,16 @@ sleep/afk   follow mine
 do not copy my skin in ʚଓ💝
  pinterest! (っ'-'  
  
- ͟͟͞
-<img width="1125" height="726" alt="Untitled20_20261205132604" src="https://github.com/user-attachments/assets/f7e95413-97c5-4ba5-81b8-883a32c162eb" />
+ ͟
 
  Strawpag꒱               Tiktok  ˗ˋˏ ♡ ˎˊ˗
               
               
-atabook
+  
 
  
   
-  Robloxlox               GitHub
+  Robloxlox                  GitHub
 
 
   ⋆. 𐙚 ˚ account 
