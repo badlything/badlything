@@ -19,17 +19,30 @@ sleep/afk   follow mine
 
 <img width="2048" height="2048" alt="Untitled16_20261203170443" src="https://github.com/user-attachments/assets/49a7f8a6-70ec-49db-a78e-72762437a8a6" />
 
-do not copy my skin in ʚଓ
- pinterest! (っ'-'  ͟͟͞
+do not copy my skin in ʚଓ💝
+ pinterest! (っ'-'  
+ 
+ ͟͟͞
 <img width="1125" height="726" alt="Untitled20_20261205132604" src="https://github.com/user-attachments/assets/f7e95413-97c5-4ba5-81b8-883a32c162eb" />
 
- Strawpag꒱              Tiktok  ˗ˋˏ ♡ ˎˊ˗
-             atabook
-  Roblox               GitHub
+ Strawpag꒱               Tiktok  ˗ˋˏ ♡ ˎˊ˗
+              
+              
+atabook
+
+ 
+  
+  Robloxlox               GitHub
 
 
   ⋆. 𐙚 ˚ account 
-꒰ঌᰔᩚ໒꒱github.com/badlything  atabook.com/badlything
+          
+
+
+꒰ঌᰔᩚ໒꒱github.com/badlything 
+
+
+atabook.com/badlything
 
 
 <img width="2048" height="372" alt="Untitled16_20261203201516" src="https://github.com/user-attachments/assets/975d409b-5de2-49f0-88f5-e393b05adc75" />
