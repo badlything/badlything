@@ -8,7 +8,9 @@
 
 C+h freely˚｡⋆୨୧˚ 💝'd
 
-  ꒰ঌ i'm with my bf Sam ໒꒱╮=͟͟͞͞💌
+  ꒰ঌ i'm with my friends ໒꒱╮=͟͟͞͞💌
+
+  they/them
 
 sleep/afk   follow mine
  
