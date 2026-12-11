@@ -1,9 +1,10 @@
-<img width="2048" height="372" alt="Untitled16_20261203201524" src="https://github.com/user-attachments/assets/2815ad00-ece7-46e6-9a74-674fe60501f6" />
+<img width="2048" height="933" alt="Untitled31_20261212070819" src="https://github.com/user-attachments/assets/65bed0d9-b15b-4832-816d-966e1acfb6ad" />
 
 
 
+<img width="2048" height="2048" alt="Untitled31_20261212070703" src="https://github.com/user-attachments/assets/37adec78-f0f7-4021-8591-ddf78f92b0d7" />
 
-<img width="2048" height="600" alt="Untitled20_20261205132108" src="https://github.com/user-attachments/assets/2da5d6d4-5bf6-41a3-866e-03971c7a00a7" />
+
 ꒷︶꒷꒥꒷‧₊꒷︶꒷꒥꒷꒷︶꒷꒥꒷‧₊˚˚꒷︶꒷꒥꒷
 
 C+h freely˚｡⋆୨୧˚ 💝'd
@@ -13,13 +14,11 @@ C+h freely˚｡⋆୨୧˚ 💝'd
   they/them
 
 sleep/afk   follow mine
- 
-<img width="2048" height="2048" alt="Untitled16_20261203170348" src="https://github.com/user-attachments/assets/ca2e1504-6d51-45f8-b48b-197a5b94cea5" />
-
-<img width="2366" height="747" alt="Untitled16_20261203201920" src="https://github.com/user-attachments/assets/443dbd50-1bce-453d-aafc-5a9982382f61" />
+<img width="2048" height="352" alt="Untitled31_20261212071213" src="https://github.com/user-attachments/assets/c3fda6f5-a73b-4763-ba39-53230f5fceb1" />
 
 
-<img width="2048" height="2048" alt="Untitled16_20261203170443" src="https://github.com/user-attachments/assets/49a7f8a6-70ec-49db-a78e-72762437a8a6" />
+<img width="2048" height="2208" alt="Untitled31_20261212071401" src="https://github.com/user-attachments/assets/13f75244-4daa-46e6-a939-805eefda24f6" />
+
 
 do not copy my skin in ʚଓ💝
  pinterest! (っ'-'  
@@ -45,7 +44,6 @@ do not copy my skin in ʚଓ💝
 
 atabook.com/badlything
 
-
-<img width="2048" height="372" alt="Untitled16_20261203201516" src="https://github.com/user-attachments/assets/975d409b-5de2-49f0-88f5-e393b05adc75" />
+<img width="2048" height="762" alt="Untitled31_20261212071442" src="https://github.com/user-attachments/assets/47dcda62-cfff-4e76-a0ed-e29642039fc5" />
 
 
